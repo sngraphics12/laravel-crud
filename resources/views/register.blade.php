@@ -13,9 +13,14 @@
         <div class="row">
             <div class="col-8 mx-auto">
 
+<<<<<<< HEAD
             <a href="show-data" class="btn btn-info">View</a>
 
             <form action="{{url('data-insert')}}" method="post">
+=======
+            <form action="{{url('data-insert')}}" method="post">
+
+>>>>>>> ae1127a9e6599e60f5873302b45061660f977fc1
             @csrf
             <input type="text" placeholder="Enter your name" class="form-control mt-3" name="name">
             <input type="email" placeholder="Enter your email" class="form-control mt-3" name="email">
@@ -32,6 +37,10 @@
 
 
 
+<<<<<<< HEAD
+=======
+
+>>>>>>> ae1127a9e6599e60f5873302b45061660f977fc1
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
   </body>
 </html>

@@ -9,11 +9,17 @@
   <body>
     <h1 class="text-center mt-5">Display Data</h1>
 
+<<<<<<< HEAD
     
         <div class="container">
             <div class="row">
                 <div class="col-8 mx-auto mt-2">
                       <a href="form" class="btn btn-info mb-3">Add User</a>
+=======
+        <div class="container">
+            <div class="row">
+                <div class="col-8 mx-auto mt-5">
+>>>>>>> ae1127a9e6599e60f5873302b45061660f977fc1
                     <table class="table table-bordered table-striped table-hover">
                         <tr>
                             <th>id</th>
@@ -31,11 +37,19 @@
                             <td>{{$value ->name}}</td>
                             <td>{{$value ->email}}</td>
                             <td>{{$value ->password}}</td>
+<<<<<<< HEAD
                             <td><a href="{{url('edit-data', $value ->id)}}" class="btn btn-success">Edit</a></td>
                             <td><a href="{{url('delete-data', $value ->id)}}" class="btn btn-danger">Delete</a></td>
                         </tr>
 
                         @endforeach
+=======
+                            <td><a href="" class="btn btn-success">Edit</a></td>
+                            <td><a href="" class="btn btn-danger">Delete</a></td>
+                        </tr>
+
+                        @endforeach 
+>>>>>>> ae1127a9e6599e60f5873302b45061660f977fc1
 
 
                     </table>

@@ -23,6 +23,10 @@ class studentController extends Controller
     {
         return view('register');
     }
+<<<<<<< HEAD
+=======
+
+>>>>>>> ae1127a9e6599e60f5873302b45061660f977fc1
     /**
      * Store a newly created resource in storage.
      */
@@ -47,10 +51,16 @@ class studentController extends Controller
     /**
      * Show the form for editing the specified resource.
      */
+<<<<<<< HEAD
     public function edit(int $id)
     {
         $students = Student::find($id);
         return view('edit', compact('students'));
+=======
+    public function edit(string $id)
+    {
+        //
+>>>>>>> ae1127a9e6599e60f5873302b45061660f977fc1
     }
 
     /**
@@ -58,6 +68,7 @@ class studentController extends Controller
      */
     public function update(Request $request, string $id)
     {
+<<<<<<< HEAD
         $students = Student::find($id);
         $students ->name = $request->name;
         $students ->email = $request->email;
@@ -65,16 +76,25 @@ class studentController extends Controller
         $students ->update();
         return redirect('show-data');
         
+=======
+        //
+>>>>>>> ae1127a9e6599e60f5873302b45061660f977fc1
     }
 
     /**
      * Remove the specified resource from storage.
      */
+<<<<<<< HEAD
     public function destroy(int $id)
     {
         $students = Student::find($id);
         $students ->delete();
         return redirect('show-data');
         
+=======
+    public function destroy(string $id)
+    {
+        //
+>>>>>>> ae1127a9e6599e60f5873302b45061660f977fc1
     }
 }
